@@ -50,7 +50,9 @@ npx tsc --noEmit && npm run build
 npx devvit playtest <subreddit_name>
 
 ```
+link: https://developers.reddit.com/apps/alibi-daily-game
 
+---
 
 4. Upload or install onto a target subreddit:
 ```bash
